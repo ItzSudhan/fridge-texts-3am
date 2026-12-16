@@ -1,7 +1,7 @@
 """Writes the one text a fridge sends its owner at 3am to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-TEXT = "Sorry to text so late. The lettuce passed peacefully at 2:51, surrounded by condiments. In lieu of flowers, please eat the spinach."
+TEXT = "Sorry to text so late. The lettuce passed peacefully in my crisper drawer at 2:51, surrounded by condiments. In lieu of flowers, please eat the spinach."
 
 
 def main():
